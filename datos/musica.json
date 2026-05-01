@@ -1,0 +1,67 @@
+{
+  "artistas": [
+    {
+      "nombre": "Diomedes Díaz",
+      "tipo": "Solista",
+      "pais": "Colombia",
+      "canciones": [
+        {
+          "titulo": "Tu eres la reina",
+          "duracion": "4:35",
+          "año": "1986",
+          "genero": "Vallenato"
+        },
+        {
+          "titulo": "Bonita",
+          "duracion": "4:15", 
+          "año": "1995",
+          "genero": "Vallenato"
+        },
+        {
+          "titulo": "Los Caminos de la Vida",
+          "duracion": "3:50",
+          "año": "1992",
+          "genero": "Vallenato"
+        }
+      ]
+    },
+    {
+      "nombre": "Carlos Vives",
+      "tipo": "Solista", 
+      "pais": "Colombia",
+      "canciones": [
+        {
+          "titulo": "La Gota Fría",
+          "duracion": "3:35",
+          "año": "1993",
+          "genero": "Vallenato"
+        },
+        {
+          "titulo": "Pa Mayte",
+          "duracion": "4:08",
+          "año": "1997",
+          "genero": "Vallenato"
+        }
+      ]
+    },
+    {
+      "nombre": "Jorge Celedón",
+      "tipo": "Solista",
+      "pais": "Colombia", 
+      "canciones": [
+        {
+          "titulo": "Ay Hombe",
+          "duracion": "4:20",
+          "año": "2004",
+          "genero": "Vallenato"
+        },
+        {
+          "titulo": "Parranda en el Cafetal",
+          "duracion": "3:55",
+          "año": "2006",
+          "genero": "Vallenato"
+        }
+      ]
+    }
+  ]
+}
